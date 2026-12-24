@@ -1,0 +1,29 @@
+{
+  "version": 4,
+  "name": "moonscars.zip",
+  "items": [
+    "Moonscars.sh",
+    "moonscars/"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Moonscars",
+    "porter": [
+      "ruslan-k"
+    ],
+    "desc": "Native ARM64 PortMaster port of Moonscars (Unity 2021.3.21f1 Mono) via portmaster-unity.",
+    "inst": "Copy your own Moonscars (GOG 1.6.009) build and run build.sh, then copy Moonscars.sh and moonscars/ to ports/.",
+    "genres": [
+      "action",
+      "platformer"
+    ],
+    "runtime": null,
+    "reqs": [
+      "64bit",
+      "opengl"
+    ],
+    "arch": [
+      "aarch64"
+    ]
+  }
+}

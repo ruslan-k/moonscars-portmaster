@@ -1,0 +1,14 @@
+work/
+out/
+prebuilt/
+vendor/
+.mono64/
+tools/MoonscarsPatcher/bin/
+tools/MoonscarsPatcher/obj/
+*.apk
+*.zip
+*.so
+ua_host
+log.txt
+log.prev.txt
+data/
